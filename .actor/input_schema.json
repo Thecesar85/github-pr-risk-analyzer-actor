@@ -1,0 +1,25 @@
+{
+  "title": "GitHub PR Risk Analyzer input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "prUrls": {
+      "title": "Pull request URLs",
+      "type": "array",
+      "description": "Public GitHub pull request URLs to analyze.",
+      "editor": "stringList",
+      "prefill": [
+        "https://github.com/Roxonn-FutureTech/Roxonn-Platform/pull/115"
+      ]
+    },
+    "deduplicate": {
+      "title": "Deduplicate URLs",
+      "type": "boolean",
+      "description": "Remove duplicate URLs before analyzing.",
+      "default": true
+    }
+  },
+  "required": [
+    "prUrls"
+  ]
+}

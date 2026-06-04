@@ -1,0 +1,20 @@
+[
+  {
+    "id": "Roxonn-FutureTech-Roxonn-Platform-115",
+    "platform": "GitHub",
+    "repo": "Roxonn-FutureTech/Roxonn-Platform",
+    "pr_url": "https://github.com/Roxonn-FutureTech/Roxonn-Platform/pull/115",
+    "issue_url": "https://github.com/Roxonn-FutureTech/Roxonn-Platform/issues/46",
+    "decision": "wait",
+    "risk": "low",
+    "action_required": "no",
+    "reasons": [],
+    "next_action": "No action now. Keep monitoring; do not add noise to the PR.",
+    "evidence_comment": "Evidence checklist: PR is open, checks/reviews inspected, payment is not counted until payout is confirmed, and any required maintainer feedback should be answered in the PR thread.",
+    "payment_status": "pending_no_confirmed_payment",
+    "payment_channel": "",
+    "money_confirmed_usd": 0,
+    "checked_at": "2026-06-04T08:25:08.128239+00:00",
+    "source_url": "https://github.com/Roxonn-FutureTech/Roxonn-Platform/pull/115"
+  }
+]

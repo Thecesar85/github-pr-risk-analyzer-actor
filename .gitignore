@@ -1,0 +1,4 @@
+INPUT.json
+OUTPUT.json
+__pycache__/
+*.pyc
